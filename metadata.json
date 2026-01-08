@@ -1,0 +1,5 @@
+{
+  "name": "GeoExplorer Kids",
+  "description": "An interactive, colorful 3D globe application designed for kids to explore world geography, learn fun country facts, and discover the wonders of our planet using the Gemini API.",
+  "requestFramePermissions": []
+}
